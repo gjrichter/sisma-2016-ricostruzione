@@ -1,0 +1,78 @@
+{
+ "method": "driving (auto) isochrones 15/30/45/60 min, Valhalla on OSM (valhalla1.openstreetmap.de), computed 2026-10-15; 13 hospitals inside the 138 crater comuni + 17 hospitals within ~25 km outside; comune = inner point of polygon; population = ISTAT census 2023",
+ "solo_cratere": {
+  "population_total": 539834,
+  "comuni_total": 138,
+  "entro_15_min": {
+   "comuni": 11,
+   "abitanti": 214386,
+   "quota_abitanti": 0.397
+  },
+  "entro_30_min": {
+   "comuni": 48,
+   "abitanti": 418748,
+   "quota_abitanti": 0.776
+  },
+  "entro_45_min": {
+   "comuni": 100,
+   "abitanti": 492868,
+   "quota_abitanti": 0.913
+  },
+  "entro_60_min": {
+   "comuni": 125,
+   "abitanti": 526937,
+   "quota_abitanti": 0.976
+  },
+  "oltre_60_min_comuni": [
+   "Antrodoco",
+   "Arrone",
+   "Bolognola",
+   "Cagnano Amiterno",
+   "Crognaleto",
+   "Farindola",
+   "Montefortino",
+   "Pietracamela",
+   "Polino",
+   "Posta",
+   "Rivodutri",
+   "Rocca Santa Maria",
+   "Valle Castellana"
+  ]
+ },
+ "con_ospedali_vicini": {
+  "population_total": 539834,
+  "comuni_total": 138,
+  "entro_15_min": {
+   "comuni": 11,
+   "abitanti": 214386,
+   "quota_abitanti": 0.397
+  },
+  "entro_30_min": {
+   "comuni": 52,
+   "abitanti": 427507,
+   "quota_abitanti": 0.792
+  },
+  "entro_45_min": {
+   "comuni": 110,
+   "abitanti": 510746,
+   "quota_abitanti": 0.946
+  },
+  "entro_60_min": {
+   "comuni": 128,
+   "abitanti": 529576,
+   "quota_abitanti": 0.981
+  },
+  "oltre_60_min_comuni": [
+   "Antrodoco",
+   "Arrone",
+   "Bolognola",
+   "Crognaleto",
+   "Montefortino",
+   "Pietracamela",
+   "Posta",
+   "Rivodutri",
+   "Rocca Santa Maria",
+   "Valle Castellana"
+  ]
+ }
+}

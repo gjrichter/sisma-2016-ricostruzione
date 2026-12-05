@@ -1,0 +1,670 @@
+[
+ {
+  "nome": "Cascia",
+  "prov": "PG",
+  "site": "https://www.comune.cascia.pg.it/",
+  "albo": null,
+  "tags": [],
+  "home_tags": [
+   "halley-it",
+   "trasp-sub"
+  ]
+ },
+ {
+  "nome": "Cerreto di Spoleto",
+  "prov": "PG",
+  "site": "https://www.comune.cerretodispoleto.pg.it/",
+  "albo": null,
+  "tags": [],
+  "home_tags": [
+   "trasp-sub"
+  ]
+ },
+ {
+  "nome": "Poggiodomo",
+  "prov": "PG",
+  "site": "https://www.comune.poggiodomo.pg.it/",
+  "albo": null,
+  "tags": [],
+  "home_tags": [
+   "halley-web",
+   "trasp-sub"
+  ]
+ },
+ {
+  "nome": "Preci",
+  "prov": "PG",
+  "site": "https://www.comune.preci.pg.it/",
+  "albo": null,
+  "tags": [],
+  "home_tags": [
+   "halley-it",
+   "trasp-sub"
+  ]
+ },
+ {
+  "nome": "Sellano",
+  "prov": "PG",
+  "site": "https://www.comune.sellano.pg.it/",
+  "albo": null,
+  "tags": [],
+  "home_tags": [
+   "trasp-sub"
+  ]
+ },
+ {
+  "nome": "Spoleto",
+  "prov": "PG",
+  "site": "https://www.comune.spoleto.pg.it/it",
+  "albo": "https://online.comune.spoleto.pg.it/cmsspoleto/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "tags": [
+   "maggioli",
+   "isi/ptpl"
+  ],
+  "home_tags": [
+   "maggioli"
+  ]
+ },
+ {
+  "nome": "Arrone",
+  "prov": "TR",
+  "site": null
+ },
+ {
+  "nome": "Ferentillo",
+  "prov": "TR",
+  "site": "https://www.comune.ferentillo.tr.it/it",
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/solhome.sto?DB_NAME=e055012",
+  "tags": [
+   "urbi"
+  ],
+  "home_tags": [
+   "maggioli",
+   "urbi"
+  ]
+ },
+ {
+  "nome": "Montefranco",
+  "prov": "TR",
+  "site": "https://www.comune.montefranco.tr.it/",
+  "albo": null,
+  "tags": [],
+  "home_tags": [
+   "halley-it",
+   "trasp-sub"
+  ]
+ },
+ {
+  "nome": "Polino",
+  "prov": "TR",
+  "site": "https://www.comune.polino.tr.it/",
+  "albo": null,
+  "tags": [],
+  "home_tags": [
+   "trasp-sub"
+  ]
+ },
+ {
+  "nome": "Fabriano",
+  "prov": "AN",
+  "site": "https://comune.fabriano.an.it/",
+  "albo": "https://fabriano.nuvolapalitalsoft.it/?page_id=35624 (ERR)",
+  "tags": [],
+  "home_tags": []
+ },
+ {
+  "nome": "Acquacanina",
+  "prov": "MC",
+  "site": null
+ },
+ {
+  "nome": "Bolognola",
+  "prov": "MC",
+  "site": "https://www.comune.bolognola.mc.it/",
+  "albo": "https://www.comune.bolognola.mc.it/albo-pretorio/",
+  "tags": [],
+  "home_tags": []
+ },
+ {
+  "nome": "Camporotondo di Fiastrone",
+  "prov": "MC",
+  "site": "https://www.comune.camporotondodifiastrone.mc.it/",
+  "albo": "https://camporotondodifiastrone.halleyegov.it/redirect.html?F=MC09",
+  "tags": [
+   "halley-egov"
+  ],
+  "home_tags": []
+ },
+ {
+  "nome": "Cingoli",
+  "prov": "MC",
+  "site": "https://www.comune.cingoli.mc.it/",
+  "albo": "https://cingoli.halleyegov.it/redirect.html?F=MC09",
+  "tags": [
+   "halley-egov"
+  ],
+  "home_tags": [
+   "halley-egov"
+  ]
+ },
+ {
+  "nome": "Fiordimonte",
+  "prov": "MC",
+  "site": "https://www.fiordimonte.it/",
+  "albo": null,
+  "tags": [],
+  "home_tags": []
+ },
+ {
+  "nome": "Macerata",
+  "prov": "MC",
+  "site": "https://www.comune.macerata.it/",
+  "albo": "https://cloud.urbi.it/urbi/progs/urp/ur1ME002.sto?DB_NAME=n1200377&StwEvent=101&OpenTree=1&Archivio=",
+  "tags": [
+   "maggioli",
+   "urbi"
+  ],
+  "home_tags": [
+   "urbi"
+  ]
+ },
+ {
+  "nome": "Matelica",
+  "prov": "MC",
+  "site": "https://www.comune.matelica.mc.it/",
+  "albo": null,
+  "tags": [],
+  "home_tags": [
+   "halley-web",
+   "halley-it",
+   "trasp-sub"
+  ]
+ },
+ {
+  "nome": "Monte Cavallo",
+  "prov": "MC",
+  "site": "https://www.comune.montecavallo.mc.it/",
+  "albo": "https://www.comune.montecavallo.mc.it/albo-pretorio/",
+  "tags": [],
+  "home_tags": []
+ },
+ {
+  "nome": "Pievebovigliana",
+  "prov": "MC",
+  "site": null
+ },
+ {
+  "nome": "Pioraco",
+  "prov": "MC",
+  "site": "https://www.comune.pioraco.mc.it/",
+  "albo": "https://halleyweb.com/c043039/mc/mc_gridev_messi.php?x=&servizio=&bck=",
+  "tags": [
+   "halley-web"
+  ],
+  "home_tags": [
+   "halley-web"
+  ]
+ },
+ {
+  "nome": "San Ginesio",
+  "prov": "MC",
+  "site": "https://www.comune.sanginesio.mc.it/",
+  "albo": "https://sanginesio.halleyegov.it/redirect.html?F=MC09",
+  "tags": [
+   "halley-egov"
+  ],
+  "home_tags": [
+   "halley-egov"
+  ]
+ },
+ {
+  "nome": "San Severino Marche",
+  "prov": "MC",
+  "site": "https://www.comune.sanseverinomarche.mc.it/",
+  "albo": "https://www.comune.sanseverinomarche.mc.it/albo-pretorio/",
+  "tags": [
+   "halley-web",
+   "gpa/halley-v"
+  ],
+  "home_tags": []
+ },
+ {
+  "nome": "Ussita",
+  "prov": "MC",
+  "site": "https://www.comune.ussita.mc.it/",
+  "albo": "https://ussita.halleyegov.it/redirect.html?F=MC09",
+  "tags": [
+   "halley-egov"
+  ],
+  "home_tags": []
+ },
+ {
+  "nome": "Acquasanta Terme",
+  "prov": "AP",
+  "site": "https://www.comune.acquasantaterme.ap.it/",
+  "albo": null,
+  "tags": [],
+  "home_tags": [
+   "trasp-sub"
+  ]
+ },
+ {
+  "nome": "Ascoli Piceno",
+  "prov": "AP",
+  "site": "https://www.comune.ap.it/home",
+  "albo": "https://www.comune.ap.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/276",
+  "tags": [],
+  "home_tags": []
+ },
+ {
+  "nome": "Comunanza",
+  "prov": "AP",
+  "site": "https://www.comune.comunanza.ap.it/",
+  "albo": null,
+  "tags": [],
+  "home_tags": [
+   "halley-it",
+   "trasp-sub"
+  ]
+ },
+ {
+  "nome": "Cossignano",
+  "prov": "AP",
+  "site": "https://www.comune.cossignano.ap.it/",
+  "albo": null,
+  "tags": [],
+  "home_tags": [
+   "trasp-sub"
+  ]
+ },
+ {
+  "nome": "Montalto delle Marche",
+  "prov": "AP",
+  "site": "https://www.comune.montaltodellemarche.ap.it/",
+  "albo": null,
+  "tags": [],
+  "home_tags": [
+   "halley-it",
+   "trasp-sub"
+  ]
+ },
+ {
+  "nome": "Amandola",
+  "prov": "FM",
+  "site": "https://www.comune.amandola.fm.it/",
+  "albo": null,
+  "tags": [],
+  "home_tags": [
+   "halley-it",
+   "trasp-sub"
+  ]
+ },
+ {
+  "nome": "Belmonte Piceno",
+  "prov": "FM",
+  "site": "https://www.comunebelmontepiceno.it/hh/index.php",
+  "albo": null,
+  "tags": [],
+  "home_tags": []
+ },
+ {
+  "nome": "Falerone",
+  "prov": "FM",
+  "site": "https://www.comune.falerone.fm.it/it",
+  "albo": "https://www.comune.falerone.fm.it/it/news/avviso-di-istituzione-albo-elettori-fuori-sede?type=3",
+  "tags": [
+   "halley-web",
+   "maggioli"
+  ],
+  "home_tags": [
+   "halley-web",
+   "maggioli"
+  ]
+ },
+ {
+  "nome": "Monsampietro Morico",
+  "prov": "FM",
+  "site": "https://www.comune.monsampietromorico.fm.it/",
+  "albo": "https://www.halleyweb.com/c044030/mc/mc_p_ricerca.php",
+  "tags": [
+   "halley-web"
+  ],
+  "home_tags": [
+   "halley-web"
+  ]
+ },
+ {
+  "nome": "Montappone",
+  "prov": "FM",
+  "site": "https://www.comune.montappone.fm.it/it",
+  "albo": "https://www.comune.montappone.fm.it/it/news/avviso-di-istituzione-albo-elettori-fuori-sede",
+  "tags": [
+   "halley-web",
+   "maggioli"
+  ],
+  "home_tags": [
+   "halley-web",
+   "maggioli"
+  ]
+ },
+ {
+  "nome": "Montefalcone Appennino",
+  "prov": "FM",
+  "site": "https://www.comune.montefalconeappennino.fm.it/",
+  "albo": "https://www.halleyweb.com/c044035/mc/mc_p_ricerca.php",
+  "tags": [
+   "halley-web"
+  ],
+  "home_tags": [
+   "halley-web"
+  ]
+ },
+ {
+  "nome": "Montefortino",
+  "prov": "FM",
+  "site": "https://www.comune.montefortino.fm.it/it",
+  "albo": "http://halleyweb.com/c044037/mc/mc_p_ricerca.php",
+  "tags": [
+   "halley-web"
+  ],
+  "home_tags": [
+   "halley-web",
+   "maggioli"
+  ]
+ },
+ {
+  "nome": "Monteleone di Fermo",
+  "prov": "FM",
+  "site": "https://www.comune.monteleonedifermo.fm.it/",
+  "albo": null,
+  "tags": [],
+  "home_tags": [
+   "halley-egov",
+   "halley-it",
+   "trasp-sub"
+  ]
+ },
+ {
+  "nome": "Montelparo",
+  "prov": "FM",
+  "site": "https://www.comune.montelparo.fm.it/it",
+  "albo": "https://www.halleyweb.com/c044043/mc/mc_p_ricerca.php",
+  "tags": [
+   "halley-web"
+  ],
+  "home_tags": [
+   "halley-web",
+   "maggioli"
+  ]
+ },
+ {
+  "nome": "Monte Rinaldo",
+  "prov": "FM",
+  "site": "https://www.comune.monterinaldo.fm.it/it",
+  "albo": "http://halleyweb.com/c044046/mc/mc_p_ricerca.php",
+  "tags": [
+   "halley-web"
+  ],
+  "home_tags": [
+   "halley-web",
+   "maggioli"
+  ]
+ },
+ {
+  "nome": "Monte Vidon Corrado",
+  "prov": "FM",
+  "site": "https://comune.montevidoncorrado.fm.it/",
+  "albo": "https://www.halleyweb.com/c044051/mc/mc_p_ricerca.php",
+  "tags": [
+   "halley-web"
+  ],
+  "home_tags": [
+   "halley-web"
+  ]
+ },
+ {
+  "nome": "Ortezzano",
+  "prov": "FM",
+  "site": "https://www.comune.ortezzano.fm.it/it",
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmsortezzano/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "tags": [],
+  "home_tags": [
+   "maggioli"
+  ]
+ },
+ {
+  "nome": "Santa Vittoria in Matenano",
+  "prov": "FM",
+  "site": null
+ },
+ {
+  "nome": "Servigliano",
+  "prov": "FM",
+  "site": "https://comune.servigliano.fm.it/",
+  "albo": "https://www.halleyweb.com/c044069/mc/mc_p_ricerca.php",
+  "tags": [
+   "halley-web"
+  ],
+  "home_tags": [
+   "halley-web"
+  ]
+ },
+ {
+  "nome": "Smerillo",
+  "prov": "FM",
+  "site": "https://www.comune.smerillo.fm.it/",
+  "albo": null,
+  "tags": [],
+  "home_tags": [
+   "halley-web",
+   "trasp-sub"
+  ]
+ },
+ {
+  "nome": "Borgo Velino",
+  "prov": "RI",
+  "site": "https://www.comune.borgovelino.ri.it/",
+  "albo": null,
+  "tags": [],
+  "home_tags": [
+   "trasp-sub"
+  ]
+ },
+ {
+  "nome": "Cittareale",
+  "prov": "RI",
+  "site": null
+ },
+ {
+  "nome": "Leonessa",
+  "prov": "RI",
+  "site": "https://www.comune.leonessa.ri.it/it",
+  "albo": "https://albo.tinnvision.cloud/?ente=00111040572",
+  "tags": [],
+  "home_tags": [
+   "maggioli",
+   "trasp-sub"
+  ]
+ },
+ {
+  "nome": "Cantalice",
+  "prov": "RI",
+  "site": "https://www.comune.cantalice.ri.it/",
+  "albo": "https://servizionline.hspromilaprod.hypersicapp.net/cmscantalice/portale/albopretorio/albopretorioconsultazione.aspx?P=400",
+  "tags": [
+   "maggioli"
+  ],
+  "home_tags": []
+ },
+ {
+  "nome": "Cittaducale",
+  "prov": "RI",
+  "site": "https://www.comune.cittaducale.ri.it/",
+  "albo": "https://cittaducale.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
+  "tags": [
+   "maggioli",
+   "jcityportal",
+   "gpa/halley-v",
+   "trasp-sub"
+  ],
+  "home_tags": [
+   "gpa/halley-v"
+  ]
+ },
+ {
+  "nome": "Rieti",
+  "prov": "RI",
+  "site": null
+ },
+ {
+  "nome": "Barete",
+  "prov": "AQ",
+  "site": "https://www.comune.barete.aq.it/",
+  "albo": "https://albo.tinnvision.cloud/?ente=00148360662",
+  "tags": [
+   "maggioli"
+  ],
+  "home_tags": [
+   "studiok",
+   "trasp-sub"
+  ]
+ },
+ {
+  "nome": "Cagnano Amiterno",
+  "prov": "AQ",
+  "site": "https://www.comune.cagnanoamiterno.aq.it/",
+  "albo": "https://albo.tinnvision.cloud/?ente=80003670660",
+  "tags": [
+   "maggioli"
+  ],
+  "home_tags": [
+   "trasp-sub"
+  ]
+ },
+ {
+  "nome": "Montereale",
+  "prov": "AQ",
+  "site": "https://www.comune.montereale.it/",
+  "albo": null,
+  "tags": [],
+  "home_tags": [
+   "trasp-sub"
+  ]
+ },
+ {
+  "nome": "Pizzoli",
+  "prov": "AQ",
+  "site": "https://www.comune.pizzoli.aq.it/",
+  "albo": null,
+  "tags": [],
+  "home_tags": [
+   "halley-it",
+   "trasp-sub"
+  ]
+ },
+ {
+  "nome": "Campli",
+  "prov": "TE",
+  "site": "https://comune.campli.te.it/",
+  "albo": "https://albo.tinnvision.cloud/?ente=80005970670",
+  "tags": [],
+  "home_tags": [
+   "trasp-sub"
+  ]
+ },
+ {
+  "nome": "Castelli",
+  "prov": "TE",
+  "site": "https://www.comune.castelli.te.it/",
+  "albo": null,
+  "tags": [],
+  "home_tags": [
+   "halley-web",
+   "trasp-sub"
+  ]
+ },
+ {
+  "nome": "Colledara",
+  "prov": "TE",
+  "site": "https://www.comune.colledara.te.it/",
+  "albo": null,
+  "tags": [],
+  "home_tags": [
+   "trasp-sub"
+  ]
+ },
+ {
+  "nome": "Cortino",
+  "prov": "TE",
+  "site": "https://www.comune.cortino.te.it/",
+  "albo": null,
+  "tags": [],
+  "home_tags": [
+   "halley-web",
+   "halley-it",
+   "trasp-sub"
+  ]
+ },
+ {
+  "nome": "Isola del Gran Sasso",
+  "prov": "TE",
+  "site": null
+ },
+ {
+  "nome": "Montorio al Vomano",
+  "prov": "TE",
+  "site": null
+ },
+ {
+  "nome": "Pietracamela",
+  "prov": "TE",
+  "site": "https://www.comune.pietracamela.te.it/",
+  "albo": "https://servizi.comune.pietracamela.te.it/redirect.html?F=MC09",
+  "tags": [
+   "maggioli"
+  ],
+  "home_tags": [
+   "halley-web",
+   "halley-egov",
+   "halley-it",
+   "maggioli"
+  ]
+ },
+ {
+  "nome": "Teramo",
+  "prov": "TE",
+  "site": "https://www.comune.teramo.it/it",
+  "albo": "https://albo.tinnvision.cloud/?ente=00174750679",
+  "tags": [],
+  "home_tags": [
+   "maggioli",
+   "trasp-sub"
+  ]
+ },
+ {
+  "nome": "Torricella Sicura",
+  "prov": "TE",
+  "site": "https://www.comune.torricellasicura.te.it/",
+  "albo": null,
+  "tags": [],
+  "home_tags": [
+   "halley-web",
+   "halley-it",
+   "trasp-sub"
+  ]
+ },
+ {
+  "nome": "Farindola",
+  "prov": "PE",
+  "site": "https://www.comune.farindola.pe.it/it",
+  "albo": "https://farindola.halleyegov.it/redirect.html?F=MC09",
+  "tags": [
+   "halley-egov"
+  ],
+  "home_tags": [
+   "halley-egov",
+   "maggioli",
+   "trasp-sub"
+  ]
+ }
+]
